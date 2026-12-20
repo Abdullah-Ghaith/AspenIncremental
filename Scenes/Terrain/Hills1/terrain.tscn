@@ -1,0 +1,187 @@
+[gd_scene format=4 uid="uid://bav1iqe70aoyr"]
+
+[ext_resource type="Texture2D" uid="uid://8wtdkbk71w35" path="res://AssetsInUse/AssetPacks/kenney_retro-texture-pack/floor_ground_grass.png" id="1_q60rq"]
+[ext_resource type="Texture2D" uid="uid://03vt0plyinos" path="res://AssetsInUse/AssetPacks/kenney_retro-texture-pack/floor_ground_dirt.png" id="2_oavyb"]
+[ext_resource type="Material" uid="uid://5fr8uo5boht8" path="res://AssetsInUse/models/StylizedGrass/stylized_grass_material.tres" id="7_4urhh"]
+[ext_resource type="Image" uid="uid://cds36i5m82ktq" path="res://Scenes/Terrain/Hills1/Foliage_0_0_0.res" id="7_t1uof"]
+[ext_resource type="ArrayMesh" uid="uid://d12p2swq1b2b8" path="res://AssetsInUse/models/StylizedGrass/grass_clump_mesh.res" id="8_7frw8"]
+[ext_resource type="Image" uid="uid://dm37kl4vunin" path="res://Scenes/Terrain/Hills1/Heightmap_0_0.res" id="8_dln74"]
+[ext_resource type="PackedScene" uid="uid://dm4sm40mh6eu2" path="res://AssetsInUse/AssetPacks/kenney_castle-pack/GLB format/bridge-draw.glb" id="9_q60rq"]
+[ext_resource type="Image" uid="uid://d07xk2hffd6wr" path="res://Scenes/Terrain/Hills1/Splatmap_0_0_0.res" id="9_utm2g"]
+[ext_resource type="Image" uid="uid://dqh1h0m1k844w" path="res://Scenes/Terrain/Hills1/Water_0_0.res" id="10_fblcw"]
+[ext_resource type="Shader" uid="uid://cqw4beruaikxa" path="res://Util/Common Shaders/flexible_toon_shader.gdshader" id="10_oavyb"]
+[ext_resource type="Texture2D" uid="uid://cj23dojtd6fka" path="res://AssetsInUse/AssetPacks/kenney_castle-pack/GLB format/Textures/colormap.png" id="11_oavyb"]
+
+[sub_resource type="Shader" id="Shader_aaxyt"]
+code = "shader_type spatial;
+render_mode cull_back,blend_mix,depth_draw_opaque,diffuse_burley,specular_schlick_ggx;
+
+#include \"res://addons/terrabrush/Resources/Shaders/heightmap_clipmap_shader_include.gdshaderinc\"
+#include \"res://Util/Common Shaders/toon_lighting.gdshaderinc\"
+
+varying vec3 _worldVertex;
+varying vec3 _worldNormal;
+varying vec3 _triplanarPos;
+varying vec3 _triplanarPowerNormal;
+
+void vertex() {
+	_worldVertex = vec3(0);
+	_worldNormal = vec3(0);
+	_triplanarPos = vec3(0);
+	_triplanarPowerNormal = vec3(0);
+	calculateHeightmapVertex(
+		MODEL_MATRIX,
+		CUSTOM0,
+		COLOR,
+		VERTEX,
+		NORMAL,		
+		_worldVertex,
+		_worldNormal,
+		_triplanarPos,
+		_triplanarPowerNormal
+	);	
+}
+
+void fragment() {
+	calculateHeightmapFragment(
+		_worldVertex,
+		_worldNormal,
+		_triplanarPos,
+		_triplanarPowerNormal,
+		COLOR,
+		ALBEDO,
+		NORMAL_MAP,
+		METALLIC,
+		SPECULAR,
+		ROUGHNESS
+	);
+}
+"
+
+[sub_resource type="PlaceholderTexture2DArray" id="PlaceholderTexture2DArray_oavyb"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_sxltw"]
+render_priority = 0
+shader = SubResource("Shader_aaxyt")
+shader_parameter/InitialCellWidth = 1.0
+shader_parameter/OffsetPosition = Vector3(0, 0, 0)
+shader_parameter/ZonesSize = 0.0
+shader_parameter/Resolution = 0.0
+shader_parameter/NumberOfZones = 0.0
+shader_parameter/ApplyLockTextures = false
+shader_parameter/ColorTextures = SubResource("PlaceholderTexture2DArray_oavyb")
+shader_parameter/WaterTextures = SubResource("PlaceholderTexture2DArray_oavyb")
+shader_parameter/WaterFactor = 1.0
+shader_parameter/TextureAlbedoHasColorMaps = PackedInt32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/TextureAlbedoHasCurves = PackedInt32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/TexturesDetail = PackedInt32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/NumberOfTextures = 0
+shader_parameter/HasNormalTextures = false
+shader_parameter/HasRoughnessTextures = false
+shader_parameter/HasHeightTextures = false
+shader_parameter/UseAntitile = true
+shader_parameter/BlendFactor = 0.0
+shader_parameter/NearestFilter = false
+shader_parameter/AlbedoAlphaChannelUsage = 0
+shader_parameter/NormalAlphaChannelUsage = 0
+shader_parameter/Triplanar = true
+shader_parameter/TexturesTriplanar = PackedInt32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/TexturesMetallic = PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/TexturesSpecular = PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/UseSharpTransitions = false
+shader_parameter/SlopeTexturing = false
+shader_parameter/SlopeTextureIndex = 1
+shader_parameter/SlopeTextureThreshold = 0.2
+shader_parameter/ApplyMetaInfoTextures = false
+shader_parameter/MetaInfoColors = PackedVector4Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/clamp_diffuse_to_max = false
+shader_parameter/cuts = 3
+shader_parameter/wrap = 0.0
+shader_parameter/steepness = 1.0
+shader_parameter/use_attenuation = true
+shader_parameter/use_specular = false
+shader_parameter/specular_strength = 1.0
+shader_parameter/specular_shininess = 16.0
+shader_parameter/use_rim = false
+shader_parameter/rim_width = 8.0
+shader_parameter/rim_color = Color(1, 1, 1, 1)
+shader_parameter/use_ramp = false
+shader_parameter/use_borders = false
+shader_parameter/border_width = 0.01
+
+[sub_resource type="TextureSetResource" id="TextureSetResource_227wx"]
+albedoTexture = ExtResource("1_q60rq")
+
+[sub_resource type="TextureSetResource" id="TextureSetResource_a8ddn"]
+albedoTexture = ExtResource("2_oavyb")
+triplanar = true
+
+[sub_resource type="TextureSetsResource" id="TextureSetsResource_b31xw"]
+textureSets = Array[TextureSetResource]([SubResource("TextureSetResource_227wx"), SubResource("TextureSetResource_a8ddn")])
+
+[sub_resource type="FoliageDefinitionResource" id="FoliageDefinitionResource_t1nsc"]
+mesh = ExtResource("8_7frw8")
+meshScale = Vector3(0.6, 0.25, 0.6)
+windStrength = 0.0
+randomPlacementRange = 0.4
+applyOnTextureIndexes = Array[int]([0])
+customShader = ExtResource("7_4urhh")
+
+[sub_resource type="FoliageResource" id="FoliageResource_xjb2d"]
+definition = SubResource("FoliageDefinitionResource_t1nsc")
+
+[sub_resource type="WaterResource" id="WaterResource_6b1r1"]
+waterFactor = 10.0
+
+[sub_resource type="ZoneResource" id="ZoneResource_xx0be"]
+heightMapImage = ExtResource("8_dln74")
+splatmapsImage = Array[Image]([ExtResource("9_utm2g")])
+foliagesImage = Array[Image]([ExtResource("7_t1uof")])
+waterImage = ExtResource("10_fblcw")
+
+[sub_resource type="ZonesResource" id="ZonesResource_kli7b"]
+zones = Array[ZoneResource]([SubResource("ZoneResource_xx0be")])
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_l0muk"]
+render_priority = 0
+shader = ExtResource("10_oavyb")
+shader_parameter/albedo = Color(1, 1, 1, 1)
+shader_parameter/albedo_texture = ExtResource("11_oavyb")
+shader_parameter/clamp_diffuse_to_max = false
+shader_parameter/cuts = 3
+shader_parameter/wrap = 0.0
+shader_parameter/steepness = 1.0
+shader_parameter/use_attenuation = true
+shader_parameter/use_specular = true
+shader_parameter/specular_strength = 1.0
+shader_parameter/specular_shininess = 16.0
+shader_parameter/use_rim = true
+shader_parameter/rim_width = 8.0
+shader_parameter/rim_color = Color(1, 1, 1, 1)
+shader_parameter/use_ramp = false
+shader_parameter/use_borders = false
+shader_parameter/border_width = 0.01
+
+[node name="Terrain" type="Node3D" unique_id=1150010361]
+
+[node name="TerraBrush" type="TerraBrush" parent="." unique_id=53735119]
+dataPath = "res://Scenes/Terrain/Hills1"
+customShader = SubResource("ShaderMaterial_sxltw")
+collisionMask = 0
+textureSets = SubResource("TextureSetsResource_b31xw")
+slopeTexturing = true
+slopeTextureThreshold = 0.3
+foliages = Array[FoliageResource]([SubResource("FoliageResource_xjb2d")])
+waterDefinition = SubResource("WaterResource_6b1r1")
+terrainZones = SubResource("ZonesResource_kli7b")
+physics_interpolation_mode = 2
+metadata/_edit_lock_ = true
+
+[node name="bridge-draw2" parent="." unique_id=1219946135 instance=ExtResource("9_q60rq")]
+transform = Transform3D(0.8047326, 2.7028179e-08, -3.9182146, -1.1383498, 3.8274662, -0.23379709, 3.7492085, 1.1621106, 0.7700217, 19.429552, -0.39794636, 8.079352)
+
+[node name="bridge-draw" parent="bridge-draw2" index="0" unique_id=746974204]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.031998634, 0, -0.15580225)
+surface_material_override/0 = SubResource("ShaderMaterial_l0muk")
+
+[editable path="bridge-draw2"]

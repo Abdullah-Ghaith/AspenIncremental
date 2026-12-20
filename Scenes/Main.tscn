@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://bqlyrng8vit3k"]
+
+[ext_resource type="PackedScene" uid="uid://bmj5dntcvtdyc" path="res://Objects/Player/player.tscn" id="1_r150o"]
+[ext_resource type="PackedScene" uid="uid://dc4h0i7w5owgy" path="res://Objects/Enemies/FlyingBug.tscn" id="2_idj7w"]
+[ext_resource type="PackedScene" uid="uid://bav1iqe70aoyr" path="res://Scenes/Terrain/Hills1/terrain.tscn" id="3_kln2b"]
+[ext_resource type="Shader" uid="uid://cn6glvrpwt4vx" path="res://Util/Common Shaders/ps1_dither.gdshader" id="4_rgh2o"]
+[ext_resource type="PackedScene" uid="uid://7l1lmet1v18y" path="res://VFX/StylizedSmoke/Simple/vfx_RED_stylized_smoke_simple.tscn" id="5_pbw6q"]
+[ext_resource type="PackedScene" uid="uid://ddjdh8eeoh1xg" path="res://AssetsInUse/models/low_australian_shepherd_renamed.glb" id="6_v1gob"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_r150o"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_idj7w"]
+sky_material = SubResource("ProceduralSkyMaterial_r150o")
+
+[sub_resource type="Environment" id="Environment_kln2b"]
+background_mode = 2
+sky = SubResource("Sky_idj7w")
+glow_enabled = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_l2ya6"]
+shader = ExtResource("4_rgh2o")
+shader_parameter/color_levels = 20.0
+shader_parameter/dither_strength = 0.5
+
+[node name="Main" type="Node3D" unique_id=1588345683]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=972143591]
+environment = SubResource("Environment_kln2b")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=437165926]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Player" parent="." unique_id=1626771980 instance=ExtResource("1_r150o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -10.420953, 31.730396)
+
+[node name="FlyingBug" parent="." unique_id=2017785191 instance=ExtResource("2_idj7w")]
+transform = Transform3D(5.8863635, -8.083845, 0.04656402, 8.08371, 5.8856, -0.11547026, 0.06593867, 0.105611004, 9.999225, -2.7849197, -8.94813, 12.28249)
+
+[node name="Terrain" parent="." unique_id=1150010361 instance=ExtResource("3_kln2b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -12.334156, 0)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1761851114]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1004060823]
+material = SubResource("ShaderMaterial_l2ya6")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="VFX_RED_StylizedSmoke_simple" parent="." unique_id=109593419 instance=ExtResource("5_pbw6q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -10.053568, 23.476147)
+
+[node name="StylizedSmokeParticles" parent="VFX_RED_StylizedSmoke_simple" index="0" unique_id=14207101

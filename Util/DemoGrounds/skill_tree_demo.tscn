@@ -1,0 +1,106 @@
+[gd_scene format=4 uid="uid://0aljwsrwpdhe"]
+
+[ext_resource type="PackedScene" uid="uid://bml1mry3eaiyc" path="res://Util/Classes/SkillButtons/skillbutton.tscn" id="1_65g5c"]
+[ext_resource type="Shader" uid="uid://7nwgbtkovjlp" path="res://Util/Common Shaders/skill_tree_nebula.gdshader" id="3_iru2f"]
+[ext_resource type="Script" uid="uid://bpg2ujht8801l" path="res://Util/Classes/SkillButtons/skill_tree_bg.gd" id="5_dgp3i"]
+[ext_resource type="Texture2D" uid="uid://8d38333q0ics" path="res://AssetsInUse/AssetPacks/SkillIcons/16x16/fa12.png" id="5_esvn6"]
+[ext_resource type="Texture2D" uid="uid://bnft7vf3q52ww" path="res://AssetsInUse/AssetPacks/SkillIcons/16x16/fa1.png" id="5_wfmth"]
+[ext_resource type="Texture2D" uid="uid://b3sdu0dfgd3ie" path="res://AssetsInUse/AssetPacks/SkillIcons/16x16/fa20.png" id="6_msx1h"]
+[ext_resource type="Texture2D" uid="uid://f3nsix41eo5u" path="res://AssetsInUse/AssetPacks/SkillIcons/16x16/fa30.png" id="7_msx1h"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_65g5c"]
+shader = ExtResource("3_iru2f")
+shader_parameter/canvas_size = Vector2(320, 180)
+shader_parameter/speed = 2.0
+shader_parameter/time_offset = 0.0
+shader_parameter/size = 10.0
+shader_parameter/seed = 37
+shader_parameter/drift_speed = 0.009
+shader_parameter/churn_speed = 0.014
+shader_parameter/gain = 1.2
+shader_parameter/max_band = 4
+shader_parameter/dither = 1.0
+shader_parameter/brightness = 0.8650000410875
+shader_parameter/pulses = PackedVector4Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/pulse_radius = 0.7
+shader_parameter/pulse_boost = 2.5
+shader_parameter/max_glow = 2.0
+shader_parameter/ring_radius = 1.1
+shader_parameter/ring_width = 0.05
+shader_parameter/ring_boost = 3.0
+shader_parameter/ring_wobble = 0.12
+shader_parameter/ring_empty = 0.1
+shader_parameter/bg_color = Color(0.1, 0.1, 0.08, 1)
+shader_parameter/c1 = Color(0.15, 0.15, 0.1, 1)
+shader_parameter/c2 = Color(0.23921569, 0.16862746, 0.05882353, 1)
+shader_parameter/c3 = Color(0.52, 0.24, 0.2, 1)
+shader_parameter/c4 = Color(0.8, 0.35, 0.2, 1)
+shader_parameter/c5 = Color(0.95, 0.58, 0.28, 1)
+shader_parameter/c6 = Color(0.95, 0.85, 0.55, 1)
+
+[node name="Control" type="Control" unique_id=867521207]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="." unique_id=1729196375 groups=["skill_tree_bg"]]
+material = SubResource("ShaderMaterial_65g5c")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("5_dgp3i")
+
+[node name="Skillbutton" parent="." unique_id=1989160771 instance=ExtResource("1_65g5c")]
+modulate = Color(1, 1, 1, 1)
+layout_mode = 0
+offset_left = 528.0
+offset_top = 389.0
+offset_right = 592.0
+offset_bottom = 453.0
+icon_texture = ExtResource("5_wfmth")
+skill_name = "boots with the fur"
+description = "she hit the floor"
+arrival_pulse_strength = 0.55
+
+[node name="Skillbutton2" parent="Skillbutton" unique_id=1756275463 instance=ExtResource("1_65g5c")]
+modulate = Color(1, 1, 1, 1)
+layout_mode = 0
+offset_left = -131.0
+offset_top = -158.0
+offset_right = -67.0
+offset_bottom = -94.0
+icon_texture = ExtResource("5_esvn6")
+skill_name = "Gear Up"
+description = "gears up"
+arrival_pulse_strength = 0.55
+
+[node name="Skillbutton" parent="Skillbutton" unique_id=405700249 instance=ExtResource("1_65g5c")]
+modulate = Color(1, 1, 1, 1)
+layout_mode = 0
+offset_left = 238.0
+offset_top = -110.0
+offset_right = 302.0
+offset_bottom = -46.0
+icon_texture = ExtResource("6_msx1h")
+skill_name = "armour"
+description = "more"
+arrival_pulse_strength = 0.55
+
+[node name="Skillbutton3" parent="Skillbutton/Skillbutton" unique_id=1641283223 instance=ExtResource("1_65g5c")]
+modulate = Color(1, 1, 1, 1)
+layout_mode = 0
+offset_left = 74.0
+offset_top = -201.0
+offset_right = 138.0
+offset_bottom = -137.0
+icon_texture = ExtResource("7_msx1h")
+skill_name = "feather"
+description = "yerp"
+arrival_pulse_strength = 0.55

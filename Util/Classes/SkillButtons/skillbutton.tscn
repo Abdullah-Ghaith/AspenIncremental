@@ -1,0 +1,132 @@
+[gd_scene format=3 uid="uid://bml1mry3eaiyc"]
+
+[ext_resource type="PackedScene" uid="uid://dcxvrq48bx1qa" path="res://VFX/SkillTree/ClickBurst/ClickBurst.tscn" id="2_2knb3"]
+[ext_resource type="Script" uid="uid://cmpgcplnel2st" path="res://Util/Classes/SkillButtons/skillbutton.gd" id="2_p6j03"]
+[ext_resource type="Shader" uid="uid://dxywu64di4q11" path="res://Util/Common Shaders/line2d_heated_chain.gdshader" id="3_p6j03"]
+[ext_resource type="Script" uid="uid://k8e7p4lbh8q1" path="res://Util/Classes/SkillButtons/heated_chain.gd" id="5_rtyuc"]
+[ext_resource type="Shader" uid="uid://bdyttsoowk7ox" path="res://Util/Classes/SkillButtons/void_frame.gdshader" id="6_2knb3"]
+[ext_resource type="Texture2D" uid="uid://du7ve3vpg01vv" path="res://AssetsInUse/Textures/BrownChain_wOutline.png" id="6_02xaj"]
+[ext_resource type="Script" uid="uid://bhxphlwgylx8t" path="res://Util/Classes/SkillButtons/void_frame.gd" id="6_aeea2"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_2knb3"]
+shader = ExtResource("6_2knb3")
+shader_parameter/rect_px = Vector2(32, 32)
+shader_parameter/icon_px = Vector2(16, 16)
+shader_parameter/state = 1
+shader_parameter/breath_speed = 2.2
+shader_parameter/avail_floor = 1.0
+shader_parameter/flash = 0.0
+shader_parameter/gap = 0.5
+shader_parameter/band = 3.0
+shader_parameter/corner = 4.0
+shader_parameter/wave_amp = 1.0
+shader_parameter/waves = 8.0
+shader_parameter/wave_speed = 0.15
+shader_parameter/hover = 0.0
+shader_parameter/swirl_phase = 0.0
+shader_parameter/hover_band = 1.5
+shader_parameter/hover_amp = 0.6
+shader_parameter/wisps = 0.0
+shader_parameter/flicker_speed = 0.4
+shader_parameter/plate_color = Color(0.06, 0.05, 0.05, 1)
+shader_parameter/ink_color = Color(0.03, 0.02, 0.03, 1)
+shader_parameter/locked1 = Color(0.18, 0.18, 0.2, 1)
+shader_parameter/locked2 = Color(0.32, 0.32, 0.35, 1)
+shader_parameter/locked3 = Color(0.48, 0.48, 0.52, 1)
+shader_parameter/locked4 = Color(0.62, 0.62, 0.66, 1)
+shader_parameter/avail1 = Color(0.24, 0.12, 0.38, 1)
+shader_parameter/avail2 = Color(0.52, 0.26, 0.88, 1)
+shader_parameter/avail3 = Color(0.74, 0.52, 1, 1)
+shader_parameter/avail4 = Color(0.93, 0.86, 1, 1)
+shader_parameter/avail_inner = Color(0.13, 0.06, 0.22, 1)
+shader_parameter/gold1 = Color(0.42, 0.26, 0.07, 1)
+shader_parameter/gold2 = Color(0.86, 0.6, 0.16, 1)
+shader_parameter/gold3 = Color(1, 0.82, 0.32, 1)
+shader_parameter/gold4 = Color(1, 0.96, 0.76, 1)
+shader_parameter/gold_inner = Color(0.22, 0.14, 0.04, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_dgp3i"]
+shader = ExtResource("3_p6j03")
+shader_parameter/tiles = 1.0
+shader_parameter/flow = -1.0
+shader_parameter/unlocked = 0.0
+shader_parameter/rest_heat = 0.45
+shader_parameter/shimmer = 0.2
+shader_parameter/shimmer_speed = 0.4
+shader_parameter/front_width = 0.4
+shader_parameter/front_heat = 2.0
+shader_parameter/dark_cutoff = 0.1
+shader_parameter/dither = 1.0
+shader_parameter/heat1 = Color(0.52156866, 0.16354196, 0.13757956, 1)
+shader_parameter/heat2 = Color(0.8, 0.15348534, 0.14154802, 1)
+shader_parameter/heat3 = Color(0.9490196, 0.5176849, 0.15982445, 1)
+shader_parameter/heat4 = Color(0.95, 0.85, 0.55, 1)
+
+[node name="Skillbutton" type="TextureButton" unique_id=1989160771]
+modulate = Color(0.5294118, 0.5294118, 0.5294118, 1)
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+custom_maximum_size = Vector2(64, 64)
+offset_right = 40.0
+offset_bottom = 40.0
+toggle_mode = true
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("2_p6j03")
+press_particles = ExtResource("2_2knb3")
+
+[node name="Icon" type="TextureRect" parent="." unique_id=168219773]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="frame" type="ColorRect" parent="Icon" unique_id=901478912]
+show_behind_parent = true
+material = SubResource("ShaderMaterial_2knb3")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("6_aeea2")
+locked_tint = Color(0.4, 0.37, 0.37, 1)
+
+[node name="Label" type="Label" parent="Icon" unique_id=550164334]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 12
+text = "0/3"
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="Line2D" type="Line2D" parent="." unique_id=846525923]
+top_level = true
+z_index = 1
+texture_repeat = 2
+material = SubResource("ShaderMaterial_dgp3i")
+position = Vector2(4, -6)
+scale = Vector2(2, 2)
+width = 17.0
+texture = ExtResource("6_02xaj")
+texture_mode = 1
+script = ExtResource("5_rtyuc")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

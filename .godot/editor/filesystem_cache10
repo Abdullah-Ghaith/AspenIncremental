@@ -1,5 +1,5 @@
 6d3b77f294a95ad2bb592a87da89201d
-::res://::1797793334
+::res://::1797794667
 art rules.txt::TextFile::-1::1796153692::0::1::::<><><>0<>0<><>::
 Design Elements.txt::TextFile::-1::1797614522::0::1::::<><><>0<>0<><>::
 icon.svg::CompressedTexture2D::5635363955228217908::1795462758::1795462769::1::::<><><>0<>0<>c4671502a61c3f2ac414a18eefa7d4b0<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
@@ -27,7 +27,7 @@ updates.gd::GDScript::4450020931874397632::1795462791::0::1::::<>MarginContainer
 ::res://addons/godotsteam/win64/::1797793325
 ::res://addons/GPUTrail-main/::1797792744
 bounce.svg::CompressedTexture2D::2386420043005070056::1795462792::1795462810::1::::<><><>0<>0<>dfec077fe7ee8f85a2a7c188d0e50f88<>res://.godot/imported/bounce.svg-2e89c7f1be0abf9630114e128366efa2.ctex::
-GPUTrail3D.gd::GDScript::163142529499475925::1795462792::0::1::::GPUTrail3D<>GPUParticles3D<>res://addons/GPUTrail-main/bounce.svg<>0<>1<><>::
+GPUTrail3D.gd::GDScript::163142529499475925::1795462792::0::1::::GPUTrail3D<>GPUParticles3D<><>0<>1<><>::
 plugin.cfg::TextFile::-1::1795462792::0::1::::<><><>0<>0<><>::
 plugin.gd::GDScript::4518378365137687286::1795462792::0::1::::<>EditorPlugin<><>0<>1<><>::
 README.md::TextFile::-1::1795462792::0::1::::<><><>0<>0<><>::
@@ -143,11 +143,15 @@ water_ripple_buffer_shader.gdshader::Shader::8503993328701535509::1796049086::0:
 water_ripple_shader.gdshader::Shader::2666312371350644954::1796049086::0::1::::<><><>0<>0<><>::
 zones_shader_include.gdshaderinc::ShaderInclude::6817960963774715024::1796049086::0::1::::<><><>0<>0<><>::
 ::res://AssetsInUse/::1797792962
-::res://AssetsInUse/AssetPacks/::1797792949
+::res://AssetsInUse/AssetPacks/::1797794689
 ::res://AssetsInUse/AssetPacks/0x72_DungeonTilesetII/::1797792904
 angel_idle_anim_f0.png::CompressedTexture2D::1052961545640428471::1796438148::1796913272::1::::<><><>0<>0<>9d7badbc40c32fa89d0552f60dea24cf<>res://.godot/imported/angel_idle_anim_f0.png-794301f5c5f3be9543843aaeaba843c3.s3tc.ctex::
 angel_idle_anim_f1.png::CompressedTexture2D::6425677921442180331::1796438148::1796912494::1::::<><><>0<>0<>48436151b9fc96c79186cfc2a2519540<>res://.godot/imported/angel_idle_anim_f1.png-f9b9251bc24b47abbdaeae2ee4c7979e.ctex::
 angel_idle_anim_f2.png::CompressedTexture2D::5656609602088870241::1796438148::1796912494::1::::<><><>0<>0<>2c1b46cf87860c64344f3c8e1b598939<>res://.godot/imported/angel_idle_anim_f2.png-776946d1a00e0592c502bf2d45d3af51.ctex::
+::res://AssetsInUse/AssetPacks/kenney_animals/::1797794698
+animal-bunny.glb::PackedScene::5584004363281312725::1797794697::1797794761::1::::<><><>0<>0<>aab016e5470722ac579cdbaeeedbf086<>res://.godot/imported/animal-bunny.glb-1e72cadc762d3fd91c53ed66919fbb98.scn::uid://l85g87np6ko5::::res://AssetsInUse/AssetPacks/kenney_animals/Textures/colormap.png
+::res://AssetsInUse/AssetPacks/kenney_animals/Textures/::1797794753
+colormap.png::CompressedTexture2D::842035753764984234::1797794606::1797794753::1::::<><><>0<>0<>a86def106bc8fe300496c063eb24640c<>res://.godot/imported/colormap.png-af83d2344282f00c17e4b269628865a4.s3tc.ctex::
 ::res://AssetsInUse/AssetPacks/kenney_castle-pack/::1797792904
 toon_kenney.tres::ShaderMaterial::6288540093931853970::1797537628::0::1::::<><><>0<>0<><>::uid://cqw4beruaikxa::::res://Util/Common Shaders/flexible_toon_shader.gdshader<>uid://cj23dojtd6fka::::res://AssetsInUse/AssetPacks/kenney_castle-pack/GLB format/Textures/colormap.png
 ::res://AssetsInUse/AssetPacks/kenney_castle-pack/GLB format/::1797792905
@@ -3394,14 +3398,15 @@ spritesheet.txt::TextFile::-1::1796417478::0::1::::<><><>0<>0<><>::
 ::res://AssetsInUse/AssetPacks/Super Pixel Effects Gigapack/spritesheet/Symbols/symbol_you_won_text_001/symbol_you_won_text_001_small_green/::1797792961
 spritesheet.png::CompressedTexture2D::1901278920703380292::1796417478::1796912606::1::::<><><>0<>0<>6cb7226b4ad3f1a387868ca603333120<>res://.godot/imported/spritesheet.png-e3e0fb6c4b7412bb655d401fb0bbd7d3.ctex::
 spritesheet.txt::TextFile::-1::1796417478::0::1::::<><><>0<>0<><>::
-::res://AssetsInUse/models/::1797792962
+::res://AssetsInUse/models/::1797794267
+low_australian_shepherd_renamed.glb::PackedScene::7388604372966100756::1797794264::1797794267::1::::<><><>0<>0<>bf5d123dda52aed8101b03a3befdc91c<>res://.godot/imported/low_australian_shepherd_renamed.glb-26785cd1068b36a346c2a4ad4502cb80.scn::
 ::res://AssetsInUse/models/Debris/::1797792962
 sm_debris_1.obj::Mesh::497396536285695994::1796909504::1797542713::1::::<><><>0<>0<>fd2cfee448b2f7e1513c0a4ff1dd5bb9<>res://.godot/imported/sm_debris_1.obj-8a8b390725b5349f273aef3ba26b0491.mesh<*>res://.godot/imported/sm_debris_1.obj-8a8b390725b5349f273aef3ba26b0491.mesh::
-::res://AssetsInUse/models/StylizedGrass/::1797792962
+::res://AssetsInUse/models/StylizedGrass/::1797794320
 grass.glb::PackedScene::7601877191184592224::1797456902::1797456980::1::::<><><>0<>0<>6e6d57ed6cc2492ef6bb58e4d25817d3<>res://.godot/imported/grass.glb-16e6c0efcb7c51e991df5abf8c05552f.scn::uid://d12p2swq1b2b8::::res://AssetsInUse/models/StylizedGrass/grass_clump_mesh.res
 grass_clump_mesh.res::ArrayMesh::9040870136522470103::1797456978::0::1::::<><><>0<>0<><>::
 stylized_grass_foliage.gdshader::Shader::422235947081020132::1797610792::0::1::::<><><>0<>0<><>::
-stylized_grass_material.tres::ShaderMaterial::2117079391446384643::1797714599::0::1::::<><><>0<>0<><>::uid://gasft87274s3::::res://AssetsInUse/models/StylizedGrass/stylized_grass_foliage.gdshader
+stylized_grass_material.tres::ShaderMaterial::2117079391446384643::1797794320::0::1::::<><><>0<>0<><>::uid://gasft87274s3::::res://AssetsInUse/models/StylizedGrass/stylized_grass_foliage.gdshader
 ::res://AssetsInUse/Textures/::1797792962
 BrownChain.png::CompressedTexture2D::5524678961954302247::1796325584::1796913403::1::::<><><>0<>0<>599e12a9aede8afd324ab28709f2f298<>res://.godot/imported/BrownChain.png-7de2a8da60abb58069fff1d457788d34.ctex::
 BrownChain_wOutline.png::CompressedTexture2D::8630382715778838543::1796913719::1796913720::1::::<><><>0<>0<>d68abb98bf38b3acafd6096c1f6ed331<>res://.godot/imported/BrownChain_wOutline.png-6e50175090c5d4951cd052810ad917e8.ctex::
@@ -3457,8 +3462,8 @@ player.gd::GDScript::2678597019831503384::1797718605::0::1::::<>CharacterBody3D<
 player.tscn::PackedScene::3249093786575256998::1797714923::0::1::::<><><>0<>0<><>::uid://crcmua858ot2k::::res://Util/Classes/ShakingCamera/shaking_camera.gd<>uid://befsdpob6chki::::res://Objects/Player/player.gd<>uid://b1be8t5hx4sh7::::res://Util/Common Shaders/pixel_edges.gdshader<>uid://bm6u8avw72swf::::res://Util/Classes/Mob/mob_area_checker.gd<>uid://2pfpvjm7krcb::::res://Util/Composition/hitbox_component.gd<>uid://mjwwo77bh2mg::::res://Util/Classes/Mob/mob_spawner.gd<>uid://bwqr0iti8dnil::::res://Util/Composition/health_component.gd
 ::res://Objects/Player/PlayerUtil/::1797626626
 ::res://Resources/::1795462845
-::res://Scenes/::1797792963
-Main.tscn::PackedScene::3533638597119202878::1797718582::0::1::::<><><>0<>0<><>::uid://bmj5dntcvtdyc::::res://Objects/Player/player.tscn<>uid://dc4h0i7w5owgy::::res://Objects/Enemies/FlyingBug.tscn<>uid://bav1iqe70aoyr::::res://Scenes/Terrain/Hills1/terrain.tscn<>uid://cn6glvrpwt4vx::::res://Util/Common Shaders/ps1_dither.gdshader<>uid://7l1lmet1v18y::::res://VFX/StylizedSmoke/Simple/vfx_RED_stylized_smoke_simple.tscn
+::res://Scenes/::1797794320
+Main.tscn::PackedScene::3533638597119202878::1797794320::0::1::::<><><>0<>0<><>::uid://bmj5dntcvtdyc::::res://Objects/Player/player.tscn<>uid://dc4h0i7w5owgy::::res://Objects/Enemies/FlyingBug.tscn<>uid://bav1iqe70aoyr::::res://Scenes/Terrain/Hills1/terrain.tscn<>uid://cn6glvrpwt4vx::::res://Util/Common Shaders/ps1_dither.gdshader<>uid://7l1lmet1v18y::::res://VFX/StylizedSmoke/Simple/vfx_RED_stylized_smoke_simple.tscn<>uid://ddjdh8eeoh1xg::::res://AssetsInUse/models/low_australian_shepherd_renamed.glb
 ::res://Scenes/Terrain/::1797792963
 ::res://Scenes/Terrain/Hills1/::1797792963
 Color_0_0.res::Image::5561001108993789290::1796069399::0::1::::<><><>0<>0<><>::
@@ -3487,6 +3492,7 @@ Heightmap_0_0.res::Image::6080005665723503954::1796256787::0::1::::<><><>0<>0<><
 Splatmap_0_0_0.res::Image::3885197029548844149::1796239668::0::1::::<><><>0<>0<><>::
 starter_cave.tscn::PackedScene::4803943402573557155::1797718417::0::1::::<><><>0<>0<><>::uid://6upowhr4ofh8::::res://AssetsInUse/AssetPacks/kenney_desert-shooter-pack/Tiles/tile_0055.png<>uid://csvg2muj5dnw1::::res://Scenes/Terrain/StarterCave/Heightmap_0_0.res<>uid://bvmavlk8yafjp::::res://Scenes/Terrain/StarterCave/Splatmap_0_0_0.res<>uid://cryrafqu632it::::res://Scenes/Terrain/StarterCave/Water_0_0.res<>uid://dshoxwmv2swco::::res://Util/MeshLibraries/CaveTiles/cave_tiles.meshlib<>uid://mq5l0nvv8fu0::::res://Util/Common Shaders/DitherPortal.gdshader<>uid://5bo867blqwtj::::res://Util/Common Shaders/VoidVolume/void_volume.gd<>uid://jwmmm2e0tdj8::::res://Util/Common Shaders/VoidVolume/void_volume.gdshader<>uid://bqge2wekv3qmr::::res://AssetsInUse/AssetPacks/Super Pixel Effects Gigapack/explosion-fire-32-5frames.png<>uid://bmj5dntcvtdyc::::res://Objects/Player/player.tscn<>uid://dmjyy64i7b57o::::res://Util/Common Shaders/ps1_post_process.gdshader
 Water_0_0.res::Image::6016629252492105439::1796256787::0::1::::<><><>0<>0<><>::
+::res://testing/::1797793366
 ::res://UI/::1797792963
 ::res://UI/DamageNumberSpawners/::1797792963
 basic.tres::LabelSettings::9169932469291193140::1796435364::0::1::::<><><>0<>0<><>::uid://deo7mhv7p8fdu::::res://Assets/Fonts/zig.ttf
@@ -3588,12 +3594,12 @@ s_bucket_circle.tres::VisualShader::1382569458624901139::1795462801::0::1::::<><
 vfx_charging_shot.tscn::PackedScene::6870982564936358052::1795462801::0::1::::<><><>0<>0<><>::uid://bdqhyuata0awb::::res://Assets/VFX/Stash/T_VFX_basic1.PNG<>uid://dt151gstsdoew::::res://Assets/VFX/Stash/circle_04_a.png
 ::res://VFX/Confetti/::1797792965
 vfx_confetti_particle.tscn::PackedScene::2728697378059777531::1795462801::0::1::::<><><>0<>0<><>::
-::res://VFX/Explosion/::1797792965
+::res://VFX/Explosion/::1797794321
 explosion.tscn::PackedScene::3468730676149440947::1797624336::0::1::::<><><>0<>0<><>::uid://c8ya45rm1hur8::::res://VFX/Explosion/m_fire_explosion.tres<>res://AssetsInUse/VFX/Explosion/s_explosion_streak.tres<>res://AssetsInUse/VFX/Explosion/s_explosion_circle.tres
 m_fire_explosion.tres::ShaderMaterial::7138671664104395467::1795462801::0::1::::<><><>0<>0<><>::uid://bte8tyqdm0si6::::res://VFX/Explosion/s_explosion_cloud.tres
-s_explosion_circle.tres::VisualShader::338612942968359153::1797714599::0::1::::<><><>0<>0<><>::uid://b2p1j4blj14m4::::res://AssetsInUse/VFX/Stash/circle_01.png<>uid://d3l4x6jywjuof::::res://AssetsInUse/VFX/Stash/T_cloudy_noise_211c.png<>uid://dpnlvg5rq136a::::res://AssetsInUse/VFX/Stash/T_MarbleNoise_tiled.png
-s_explosion_cloud.tres::VisualShader::3730305100108061919::1797714599::0::1::::<><><>0<>0<><>::uid://cahbk8bogubp1::::res://AssetsInUse/VFX/Stash/T_VFX_Noise_44xainv.png<>uid://d3l4x6jywjuof::::res://AssetsInUse/VFX/Stash/T_cloudy_noise_211c.png<>uid://bp14lbtv1pamo::::res://AssetsInUse/VFX/Stash/T_PerlinNoise_46_inv.png<>uid://dl0d2vxfvewhd::::res://Util/VisualShaderNodes/pixel_dither_node.gd
-s_explosion_streak.tres::VisualShader::8790118026154286590::1797714600::0::1::::<><><>0<>0<><>::uid://ds2vm7sg7wftm::::res://AssetsInUse/VFX/Stash/T_4_streaks.png<>uid://ddapggerad47u::::res://AssetsInUse/VFX/Stash/T_PerlinNoise_Tiled11_inv.png
+s_explosion_circle.tres::VisualShader::338612942968359153::1797794320::0::1::::<><><>0<>0<><>::uid://b2p1j4blj14m4::::res://AssetsInUse/VFX/Stash/circle_01.png<>uid://d3l4x6jywjuof::::res://AssetsInUse/VFX/Stash/T_cloudy_noise_211c.png<>uid://dpnlvg5rq136a::::res://AssetsInUse/VFX/Stash/T_MarbleNoise_tiled.png
+s_explosion_cloud.tres::VisualShader::3730305100108061919::1797794320::0::1::::<><><>0<>0<><>::uid://cahbk8bogubp1::::res://AssetsInUse/VFX/Stash/T_VFX_Noise_44xainv.png<>uid://d3l4x6jywjuof::::res://AssetsInUse/VFX/Stash/T_cloudy_noise_211c.png<>uid://bp14lbtv1pamo::::res://AssetsInUse/VFX/Stash/T_PerlinNoise_46_inv.png<>uid://dl0d2vxfvewhd::::res://Util/VisualShaderNodes/pixel_dither_node.gd
+s_explosion_streak.tres::VisualShader::8790118026154286590::1797794321::0::1::::<><><>0<>0<><>::uid://ds2vm7sg7wftm::::res://AssetsInUse/VFX/Stash/T_4_streaks.png<>uid://ddapggerad47u::::res://AssetsInUse/VFX/Stash/T_PerlinNoise_Tiled11_inv.png
 ::res://VFX/Fireball/::1797792965
 fireball.tscn::PackedScene::154889293721715704::1795462801::0::1::::<><><>0<>0<><>::uid://c4qw8orrlaw0p::::res://Assets/VFX/Fireball/fireball_mesh1.obj<>uid://biu4ae5bnwocs::::res://VFX/Fireball/fireball_shader.tres<>uid://bptl8w41g5yvk::::res://VFX/Fireball/fireball_header_shader.tres<>uid://b2h5yjuphcg0::::res://VFX/Fireball/fireball_trail_shader.tres<>uid://d33h5bd8y1ibj::::res://Assets/VFX/Fireball/T_VFX_basic1.PNG<>uid://b8qfmikptj445::::res://VFX/Fireball/sparks.tres
 fireball_header_shader.tres::VisualShader::3479204535213593092::1795462801::0::1::::<><><>0<>0<><>::
@@ -3619,8 +3625,8 @@ vfx_screen_edge_hit.tscn::PackedScene::5661081104998548779::1795462801::0::1::::
 ::res://VFX/SkillTree/ClickBurst/::1797792965
 ClickBurst.tscn::PackedScene::7348426728717792048::1796397741::0::1::::<><><>0<>0<><>::
 ::res://VFX/StylizedSmoke/::1797792965
-::res://VFX/StylizedSmoke/Simple/::1797792965
+::res://VFX/StylizedSmoke/Simple/::1797794320
 stylized_smoke_particles.tscn::PackedScene::8635122364913234062::1797715053::0::1::::<><><>0<>0<><>::uid://dho06s46do5l8::::res://VFX/StylizedSmoke/Simple/s_stylized_smoke_simple.tres<>uid://jw228juv6arl::::res://AssetsInUse/VFX/StylizedSmoke/smoke_model.obj
-s_stylized_smoke_simple.tres::VisualShader::7681059521165303247::1797714599::0::1::::<><><>0<>0<><>::uid://dl0d2vxfvewhd::::res://Util/VisualShaderNodes/pixel_dither_node.gd
+s_stylized_smoke_simple.tres::VisualShader::7681059521165303247::1797794320::0::1::::<><><>0<>0<><>::uid://dl0d2vxfvewhd::::res://Util/VisualShaderNodes/pixel_dither_node.gd
 vfx_BLUE_stylized_smoke_simple.tscn::PackedScene::3113194605111516289::1797614534::0::1::::<><><>0<>0<><>::uid://dho06s46do5l8::::res://VFX/StylizedSmoke/Simple/s_stylized_smoke_simple.tres<>uid://jw228juv6arl::::res://AssetsInUse/VFX/StylizedSmoke/smoke_model.obj
 vfx_RED_stylized_smoke_simple.tscn::PackedScene::2270350074614869514::1797715057::0::1::::<><><>0<>0<><>::uid://dva6g6r6bry8u::::res://VFX/StylizedSmoke/Simple/stylized_smoke_particles.tscn

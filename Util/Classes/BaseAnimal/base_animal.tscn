@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://b4fowbdae6ud6"]
+
+[ext_resource type="Script" uid="uid://cuapjfh2umjjy" path="res://Util/Classes/BaseAnimal/base_animal.gd" id="1_d5seo"]
+
+[node name="BaseAnimal" type="CharacterBody3D" unique_id=417142793]
+collision_mask = 0
+script = ExtResource("1_d5seo")

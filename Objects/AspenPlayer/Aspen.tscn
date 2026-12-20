@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cui33feasd654"]
+
+[ext_resource type="PackedScene" uid="uid://ddjdh8eeoh1xg" path="res://AssetsInUse/models/low_australian_shepherd_renamed.glb" id="1_e4tpk"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e4tpk"]
+size = Vector3(2.8076172, 0.86865234, 0.79345703)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l65c4"]
+size = Vector3(1, 1.2700195, 1.0258789)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lvux7"]
+size = Vector3(1, 1.8831787, 1.1040039)
+
+[node name="Player" type="CharacterBody3D" unique_id=331186931]
+
+[node name="Sketchfab_Scene" parent="." unique_id=2022463163 instance=ExtResource("1_e4tpk")]
+transform = Transform3D(-0.074999996, 0, -6.556708e-09, 0, 0.074999996, 0, 6.556708e-09, 0, -0.074999996, 0, 0, 0)
+
+[node name="BodyCollisionShape" type="CollisionShape3D" parent="." unique_id=1789986900]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.019042969, 1.6766595, 0.103271484)
+shape = SubResource("BoxShape3D_e4tpk")
+
+[node name="FrontLegsCollisionShape" type="CollisionShape3D" parent="." unique_id=1324941010]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6267846, 0.66177356, -0.05324936)
+shape = SubResource("BoxShape3D_l65c4")
+
+[node name="BackLegsCollisionShape" type="CollisionShape3D" parent="." unique_id=1124625169]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2007577, 1.0279088, 0.1458829)
+shape = SubResource("BoxShape3D_lvux7")

@@ -1,0 +1,1 @@
+class_name BaseAnimal extends CharacterBody3D

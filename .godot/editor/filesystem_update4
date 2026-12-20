@@ -1,0 +1,10 @@
+res://Scenes/Main.tscn
+res://AssetsInUse/models/StylizedGrass/stylized_grass_material.tres
+res://VFX/StylizedSmoke/Simple/s_stylized_smoke_simple.tres
+res://VFX/Explosion/s_explosion_circle.tres
+res://VFX/Explosion/s_explosion_cloud.tres
+res://VFX/Explosion/s_explosion_streak.tres
+res://Objects/AspenPlayer/Aspen.tscn
+res://Util/Classes/BaseAnimal/base_animal.gd
+res://Objects/Animals/Bunny/bunny.tscn
+res://Util/Classes/BaseAnimal/base_animal.tscn

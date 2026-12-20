@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bv4pqxonihfkg"]
+
+[ext_resource type="PackedScene" uid="uid://b4fowbdae6ud6" path="res://Util/Classes/BaseAnimal/base_animal.tscn" id="1_fg8pb"]
+[ext_resource type="PackedScene" uid="uid://cls60a36m6q1j" path="res://AssetsInUse/AssetPacks/kenney_animals/animal-bunny.glb" id="2_j76d4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j76d4"]
+size = Vector3(1, 1.3231201, 1)
+
+[node name="BaseAnimal" unique_id=417142793 instance=ExtResource("1_fg8pb")]
+
+[node name="animal-bunny2" parent="." index="0" unique_id=306831329 instance=ExtResource("2_j76d4")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." index="1" unique_id=1950099511]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7286046, 0)
+shape = SubResource("BoxShape3D_j76d4")

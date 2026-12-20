@@ -1,4 +1,6 @@
 CollisionShape3D
+CharacterBody3D
+ShakingCamera
 HealthComponent
 HitboxComponent
 HurtBoxComponent
@@ -10,5 +12,3 @@ MeshInstance3D
 GPUParticles3D
 Node3D
 KnockbackComponent
-State
-AnimatedSprite3D

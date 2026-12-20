@@ -1,6 +1,6 @@
+ShakingCamera
 CollisionShape3D
 CharacterBody3D
-ShakingCamera
 HealthComponent
 HitboxComponent
 HurtBoxComponent
